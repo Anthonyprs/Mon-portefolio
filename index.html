@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma page html</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.ico" />
+    <style>
+        .bouton {
+            background-color: aqua;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            display: inline;
+        }
+        #Bouton-1 {
+            background-color: red;
+        }
+        #Bouton-2 {
+            font-weight: bold;
+        }
+    </style>
+    <script>
+        alert("Bienvenue sur mon site")
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Ma page html</h1>
+        <nav>
+            <ul>
+                <li><a href="a.html">La balise d'ancrage a.</a></li>
+                <li><a href="div.html">La balise div</a></li>
+                <li><a href="form.html">La balise form pour les formulaires.</a></li>
+                <li><a href="headings.html">Les balises de titres</a></li>
+                <li><a href="img.html">La balise d'image</a></li>
+                <li><a href="input.html">La balise d'input</a></li>
+                <li><a href="Listes.html">Les balises ul,ol et li pour les listes.</a></li>
+                <li><a href="p.html">La balise pour les paragraphe</a></li>
+                <li><a href="span.html">La balise pour selectionner du texte.</a>.</li>
+                <li><a href="stong-em.html">Les balise pour mettre en gras ou en italique.</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Article de blog</h2>
+            <article>
+              <h3>Mon super article</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem, cumque quisquam numquam natus tempora earum perspiciatis magni aliquam dolores, commodi enim vel tenetur ea praesentium! Odio in consequatur molestias sequi.</p>
+              <p>
+                <strong>
+                L'introduction de mon article de blog résumée en un paragraphe
+                </strong>
+            </p>
+            </article>
+        </section>
+        <section>
+            <h2>Input texte</h2>
+            <input type="text"/>
+            <br />
+            <br />
+            <textarea 
+            rows="5" 
+            cols="50"
+            placeholder="Adressemail"
+            ></textarea>
+        </section>
+        <section>
+            <h2>Autres</h2>
+            <code>print=("Bonjour")</code>
+
+        </section>
+        <section>
+            <h2>Boutons</h2>
+            <div class="bouton" id="Bouton-1">Bouton1</div>
+            <div class="bouton" id="Bouton-2">bouton2</div>
+        </section>
+        <section>
+            <h2>Tableau</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Prénom</th>
+                    <th>Age</th>
+                    <th>Moyenne</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Anthony</td>
+                    <td>24</td>
+                    <td>15/20</td>
+                </tr>
+                <tr>
+                    <td>Logan</td>
+                    <td>27</td>
+                    <td>16/20</td>
+                </tr>
+
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>2</td>
+                    <td>25.5</td>
+                    <td>15.5/20</td>
+                </tr>
+            </tfoot>
+        </table>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <h5>Réseau sociaux</h5>
+            <ul>
+                <li><a href="www.youtube.com">youtube</a></li>
+                <li><a href="www.tiktok.com">tiktok</a></li>
+                <li><a href="www.instagram.com">instagram</a></li>
+            </ul>
+        </div>
+        <span>Mapagehtmlnuméro1</span>
+    </footer>
+   
+</body>
+ <script src="main.js"></script>
+</html>
